@@ -2,13 +2,13 @@
   "events": {
     "ET00451914": {
       "dates": {
-        "20261222": "NOT_OPEN",
         "20261223": "NOT_OPEN",
         "20261224": "NOT_OPEN",
         "20261225": "NOT_OPEN",
         "20261226": "NOT_OPEN",
         "20261227": "NOT_OPEN",
-        "20261228": "NOT_OPEN"
+        "20261228": "NOT_OPEN",
+        "20261229": "NOT_OPEN"
       },
       "fingerprint": "Aries Plex||",
       "shows": {}
